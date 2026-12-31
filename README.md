@@ -14,7 +14,7 @@ A self-hosted chess trainer in the browser: tactics puzzles by theme, and a Stoc
 The server is written in Rust, the page in plain JavaScript, the data lives in one SQLite file.
 
 ## Install and start
-You need Rust 1.97 or newer and a C compiler (SQLite is built from source). Start from the repository folder, because
+You need git, Rust 1.97 or newer and a C compiler (SQLite is built from source; Debian/Ubuntu packages: `git`, `build-essential`). Game import also needs the system's root certificates (`ca-certificates`). Start from the repository folder, because
 the program finds `static/`, `puzzles/` and `openings/` relative to it.
 
 ```sh
@@ -41,8 +41,8 @@ The first runs the Rust unit tests, the second (needs Node.js) the tests of the 
 - The Rust tests cover only a small part of the server (parsing, deadlines, export). The server was rewritten from an
   earlier Python version and compared against it; those comparisons are not part of this repository.
 - Import from the real chess.com service and the Docker image were not tested while preparing this repository.
-- `puzzles/subset.csv` can be rebuilt with `python3 tools/build_subset.py` (needs Python and the `zstd` program);
-  the input and checksum are in `puzzles/SOURCE.txt`.
+- `puzzles/subset.csv` can be rebuilt with `python3 tools/build_subset.py lichess_db_puzzle.csv.zst` (needs Python and the
+  `zstd` program); where to download the input, and its checksum, are in `puzzles/SOURCE.txt`.
 
 ## Licence and credits
 GPL-3.0-or-later (see `LICENSE`), because it includes GPL code: chessground and Stockfish.
