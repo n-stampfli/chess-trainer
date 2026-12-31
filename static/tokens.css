@@ -1,0 +1,40 @@
+/* Design tokens: dark first, cool greys, one loud colour (ice), cream for "on". Fonts are vendored (OFL). */
+@font-face { font-family: "Sora"; src: url("vendor/fonts/Sora-ExtraBold.otf") format("opentype"); font-weight: 800; font-display: swap; }
+@font-face { font-family: "Sora"; src: url("vendor/fonts/Sora-SemiBold.otf") format("opentype"); font-weight: 600; font-display: swap; }
+@font-face { font-family: "Sora"; src: url("vendor/fonts/Sora-Light.otf") format("opentype"); font-weight: 300; font-display: swap; }
+@font-face { font-family: "Noto Sans"; src: url("vendor/fonts/NotoSans-Regular.ttf") format("truetype"); font-weight: 400; font-display: swap; }
+@font-face { font-family: "Noto Sans"; src: url("vendor/fonts/NotoSans-Bold.ttf") format("truetype"); font-weight: 700; font-display: swap; }
+@font-face { font-family: "Noto Serif Display"; src: url("vendor/fonts/NotoSerifDisplay-Italic.ttf") format("truetype"); font-weight: 400; font-style: italic; font-display: swap; }
+@font-face { font-family: "Noto Sans Mono"; src: url("vendor/fonts/NotoSansMono-Regular.ttf") format("truetype"); font-weight: 400; font-display: swap; }
+
+:root {
+  --cool-950: #0a0b0d; --cool-900: #121418; --cool-850: #181b20; --cool-800: #20242a; --cool-700: #2c3139;
+  --cool-500: #5d6470; --cool-400: #9ba1aa; --cool-200: #d5d9df; --cool-50: #f5f5f7;
+  --cream: #f1e6c8; --cream-ink: #2b2717;
+  --ice: #b4c8dc; --ice-ink: #0a0b0d; --ice-text: #c4d5e6;
+  --loud: var(--ice); --loud-ink: var(--ice-ink);
+  --bg: var(--cool-950); --surface: var(--cool-900); --surface-2: var(--cool-850); --surface-3: var(--cool-800);
+  --line: rgba(245,245,247,.12); --line-soft: rgba(245,245,247,.06);
+  --text: var(--cool-50); --text-2: var(--cool-400); --text-3: var(--cool-500);
+  --focus: var(--ice);
+  /* state: text or a dot WITH a word, never a fill */
+  --ok: #8fd3a6; --warn: #f2c46b; --danger: #ff8a7a; --info: #8ec5f0;
+  --font-display: "Sora", "Noto Sans", sans-serif; --font-text: "Noto Sans", sans-serif;
+  --font-voice: "Noto Serif Display", "Noto Serif", serif; --font-mono: "Noto Sans Mono", ui-monospace, monospace;
+  --t-mega: clamp(64px, 12vw, 176px); --t-display: clamp(44px, 7vw, 96px); --t-title: clamp(28px, 3.4vw, 44px);
+  --t-head: 22px; --t-body: 16px; --t-small: 13px; --t-micro: 11px;
+  --track-mega: -0.045em; --track-display: -0.035em; --track-title: -0.02em; --track-micro: 0.02em;
+  --s-1: 4px; --s-2: 8px; --s-3: 12px; --s-4: 16px; --s-6: 24px; --s-8: 32px; --s-12: 48px; --s-16: 64px; --s-24: 96px;
+  --gutter: clamp(16px, 4vw, 48px);
+  --r-window: 28px; --r-tile: 22px; --r-inner: 14px; --r-control: 10px; --r-small: 6px; --r-pill: 999px;
+  --ease: cubic-bezier(.22, 1, .36, 1);
+  --d-press: 120ms; --d-ui: 180ms; --d-move: 360ms; --d-value: 240ms;
+  color-scheme: dark;
+}
+html { background: var(--bg); color: var(--text); font: 400 var(--t-body)/1.55 var(--font-text);
+  -webkit-font-smoothing: antialiased; text-rendering: optimizeLegibility; }
+.num, time, td.n { font-variant-numeric: tabular-nums; }
+.meta { font: 400 var(--t-micro)/1.4 var(--font-mono); letter-spacing: var(--track-micro); color: var(--text-2); }
+:focus-visible { outline: 2px solid var(--focus); outline-offset: 2px; }
+button:active { transform: scale(.97); transition: transform var(--d-press) var(--ease); }
+@media (prefers-reduced-motion: reduce) { *, *::before, *::after { animation: none !important; transition: none !important; } }

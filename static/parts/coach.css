@@ -1,0 +1,12 @@
+/* Coach verdict: type and hairlines only; mistakes in --warn text, inaccuracies in ice, nothing coloured as a box. */
+.coach-verdict{padding:var(--s-3) 0;margin:var(--s-3) 0;border-top:1px solid var(--line);border-bottom:1px solid var(--line)}
+.coach-head{display:flex;align-items:baseline;gap:var(--s-3)}
+.coach-mark{display:inline-flex;min-width:2.2em;font:400 var(--t-head)/1 var(--font-mono);color:var(--cream)}
+.coach-title{font:600 var(--t-head)/1.2 var(--font-display);letter-spacing:var(--track-title)}
+.coach-verdict.inaccuracy .coach-mark,.coach-verdict.inaccuracy .coach-title{color:var(--ice-text)}
+.coach-verdict.mistake .coach-mark,.coach-verdict.mistake .coach-title,.coach-verdict.blunder .coach-mark,.coach-verdict.blunder .coach-title{color:var(--warn)}
+.coach-reason,.coach-best{margin:var(--s-2) 0 0;max-width:56ch}
+.coach-best{color:var(--text-2)}
+.coach-best[hidden]{display:none}
+.coach-actions{display:flex;flex-wrap:wrap;gap:var(--s-2);margin-top:var(--s-3)}
+.coach-actions .btn{min-height:44px;flex:1 1 140px}

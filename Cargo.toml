@@ -1,0 +1,19 @@
+[package]
+name = "chess-trainer"
+version = "0.1.0"
+edition = "2024"
+rust-version = "1.97"
+license = "GPL-3.0-or-later"
+publish = false
+
+[dependencies]
+rustls = { version = "=0.23.49", default-features = false, features = ["ring", "std", "tls12"] }
+rustls-native-certs = "=0.8.3"
+socket2 = "=0.6.1"
+rusqlite = { version = "=0.37.0", default-features = false, features = ["bundled"] }
+
+[lints.rust]
+unsafe_code = "forbid"
+
+[profile.release]
+strip = true

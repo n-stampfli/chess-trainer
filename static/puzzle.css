@@ -1,0 +1,55 @@
+/* Themes list, theme intro, puzzle player, set summary. Type and hairlines; the board is the one huge thing on the puzzle. */
+h1.display{font:800 var(--t-display)/.95 var(--font-display);letter-spacing:var(--track-display);margin:var(--s-12) 0 var(--s-3)}
+
+/* start page: one calm list of themes, the level is the big number */
+.themelist{max-width:880px;border-top:1px solid var(--line)}
+a.card.trow,.themelist a.card{padding:var(--s-4) 0;column-gap:var(--s-6)}
+.themelist a.card h3{font:600 var(--t-head)/1.2 var(--font-display);letter-spacing:var(--track-title);margin:0}
+.themelist a.card .row>span.lvl{grid-column:2;grid-row:1 / span 3;margin:0;font:600 clamp(32px,4.4vw,48px)/1 var(--font-display);letter-spacing:var(--track-display);color:var(--text)}
+.themelist a.card .row>span:not(.lvl){font:400 var(--t-small)/1.4 var(--font-mono);color:var(--text-2);margin-top:var(--s-1)}
+
+/* plain rows for the entries that are not themes (Learn the board, drills) */
+.grid.rows{border-top:1px solid var(--line)}
+.vision-card,.drill-card,.drills-home .card{padding:var(--s-3) 0}
+#view>a.card{max-width:880px}
+.vision-card h3,.drill-card h3{font:600 var(--t-body)/1.3 var(--font-text);margin:0}
+.vision-card .lvl,.drill-card .lvl{display:none}
+.home-head{font:600 var(--t-head)/1.2 var(--font-display);margin:var(--s-8) 0 var(--s-1)}
+.drills-home{margin-bottom:var(--s-4)}
+
+/* theme intro */
+.intro-level{display:flex;align-items:baseline;gap:var(--s-3);margin-top:var(--s-4);padding-top:var(--s-3);border-top:1px solid var(--line)}
+.intro-level .lvl{font:800 clamp(40px,5vw,56px)/1 var(--font-display);letter-spacing:var(--track-display)}
+.layout>div>.caption{margin:var(--s-2) 0 0;font:400 var(--t-small)/1.4 var(--font-mono);color:var(--text-2)}
+.panel.intro h1{margin-top:0}
+.panel.intro .tip{font-size:var(--t-body)}
+
+/* puzzle */
+.layout.puzzle .panel{padding-top:0}
+.puzzle-meta{margin-bottom:var(--s-3)}
+.layout.puzzle .status{font:800 clamp(32px,3.6vw,52px)/1.05 var(--font-display);letter-spacing:var(--track-display);min-height:1.1em}
+.layout.puzzle .sub{margin:var(--s-2) 0 var(--s-4);font-size:var(--t-body);color:var(--text-2)}
+.layout.puzzle .info{margin:0 0 var(--s-3);min-height:1.4em}
+.layout.puzzle .status[role=alert]{font:600 var(--t-head)/1.3 var(--font-display)}
+.layout.puzzle .actions{margin-top:var(--s-4)}
+.histwrap{padding-top:var(--s-3);border-top:1px solid var(--line)}
+.histbar button{min-width:44px;padding:0}
+.movelog{font-family:var(--font-mono)}
+.movelog .mn{color:var(--text-3)}
+.solution .sol-label{font:600 var(--t-head)/1.3 var(--font-display);letter-spacing:var(--track-title);margin-bottom:var(--s-3)}
+.solution .actions{margin-top:var(--s-3)}
+.puzzle-meta+.note-line{margin-top:0}
+
+/* set summary: the score is the huge thing */
+.panel.summary{border-top:0;max-width:640px}
+.panel.summary h1{font:600 var(--t-head)/1.2 var(--font-display);letter-spacing:var(--track-title);margin:var(--s-8) 0 0}
+.panel.summary .big{font:800 var(--t-mega)/.9 var(--font-display);letter-spacing:var(--track-mega);margin:var(--s-3) 0 var(--s-4)}
+.panel.summary .dots{gap:10px;margin:0 0 var(--s-3)}
+.panel.summary .dot{width:16px;height:16px}
+.panel.summary .sub{font-size:var(--t-small);font-family:var(--font-mono)}
+.panel.summary h2{font-size:var(--t-head)}
+
+/* chessground's file letters start 24px to the right of the board and push the page 24px wider on a phone */
+.cg-wrap coords.files{left:0}
+@media (min-width:761px){.layout.puzzle>.panel{border-top:0}}
+button.primary:disabled{background:var(--surface-3);border-color:var(--line);color:var(--text-2)}

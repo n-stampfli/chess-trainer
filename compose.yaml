@@ -1,0 +1,20 @@
+services:
+  chess-trainer:
+    build: .
+    image: chess-trainer:local
+    restart: unless-stopped
+    ports:
+      # No login: published to this computer only.
+      - "127.0.0.1:${PORT:-8080}:${PORT:-8080}"
+    environment:
+      PORT: "${PORT:-8080}"
+      CHESS_COM_USER: "${CHESS_COM_USER:-}"
+    read_only: true
+    user: "10001:10001"
+    cap_drop: [ALL]
+    security_opt: ["no-new-privileges:true"]
+    tmpfs: ["/tmp"]
+    volumes:
+      - chess-data:/data
+volumes:
+  chess-data:

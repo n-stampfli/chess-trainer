@@ -1,0 +1,37 @@
+/* Drills: the board is the one huge thing on a question; the score is the huge thing on the summary */
+.qhead{display:flex;justify-content:space-between;align-items:baseline;gap:var(--s-3);flex-wrap:wrap}
+.qhead h2{font:600 var(--t-head)/1.2 var(--font-display);margin:var(--s-2) 0}
+.layout.drill{margin-top:var(--s-2)}
+.layout.drill .board{cursor:pointer}
+.layout.drill .side{padding-top:0;border-top:0}
+.layout.drill .side .ask{font:600 var(--t-head)/1.3 var(--font-display);letter-spacing:var(--track-title);margin:var(--s-2) 0}
+.layout.drill .status{font:600 var(--t-head)/1.35 var(--font-text);letter-spacing:0}
+.layout.drill .status.good{color:var(--cream)}
+.bar.timer{height:6px;margin-bottom:var(--s-4)}
+.bar.timer>i{transition:none;background:var(--ice)}
+.bar.timer.low>i{background:var(--warn)}
+.field{display:flex;align-items:center;gap:var(--s-2);margin-top:var(--s-4)}
+.intro{border-top:0;padding-top:0;max-width:640px}
+.intro p{max-width:60ch}
+.panel.summary{border-top:0;padding-top:0;max-width:640px}
+.summary .big{font:800 var(--t-display)/.95 var(--font-display);letter-spacing:var(--track-mega);margin:var(--s-3) 0 var(--s-4)}
+.missed{padding-left:1.2em;margin:.3em 0}
+.missed li{margin:.3em 0}
+.good{color:var(--cream);font-weight:600}
+/* charts: ice for mistakes, amber for blunders, cream for the average; no red or green */
+.chart{width:100%;height:auto;display:block}
+.chart .grid{stroke:var(--line);stroke-width:1}
+.chart .tick{fill:var(--text-2);font:400 11px var(--font-mono)}
+.chart rect.blunder{fill:var(--warn)}
+.chart rect.mistake{fill:var(--ice)}
+.chart rect.zero{fill:var(--line)}
+.chart circle.bot{fill:var(--text-2)}
+.chart polyline.avg,.spark2 polyline.avg{fill:none;stroke:var(--cream);stroke-width:2.5;stroke-linejoin:round;stroke-linecap:round}
+.legend{display:flex;flex-wrap:wrap;gap:var(--s-1) var(--s-4);margin-top:var(--s-2);font-size:var(--t-small)}
+.sw{display:inline-block;width:12px;height:12px;border-radius:3px;vertical-align:-1px}
+.sw.blunder{background:var(--warn)}.sw.mistake{background:var(--ice)}.sw.avg{background:var(--cream);height:3px;vertical-align:3px}.sw.bot{background:var(--text-2);border-radius:50%;width:8px;height:8px}
+.accrow{display:grid;grid-template-columns:11em 220px 1fr;gap:var(--s-3);align-items:center;padding:var(--s-2) 0;border-bottom:1px solid var(--line)}
+.accrow span:last-child{font:400 var(--t-small)/1.4 var(--font-mono);color:var(--text-2)}
+.spark2{width:220px;height:48px}
+.spark2 .dotc{fill:var(--cream)}
+@media (max-width:760px){.accrow{grid-template-columns:1fr}.spark2{width:100%}}

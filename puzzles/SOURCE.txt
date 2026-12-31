@@ -1,0 +1,12 @@
+Input of tools/build_subset.py (not committed, 311 MB):
+  file:     lichess_db_puzzle.csv.zst
+  from:     https://database.lichess.org/lichess_db_puzzle.csv.zst
+  date:     Last-Modified Tue, 01 Dec 2026 20:55:29 GMT (downloaded 2026-12-18)
+  size:     311006374 bytes
+  sha256:   5ca83388981ff2f480ebc2e18f532bef820ec89312ec0583cd5c19a9d52ef12a
+            (computed by us: Lichess publishes no checksum, the .sha256 URL is a 404)
+  license:  CC0
+Output:
+  puzzles/subset.csv, 3600 rows (400 x 9 themes)
+  sha256:   ec9c6edd661bb881faebe58849b5604180777522528648d1be53ab2bb1cb1202
+Rebuild:  python3 tools/build_subset.py lichess_db_puzzle.csv.zst   (needs the zstd CLI)

@@ -1,0 +1,991 @@
+[
+ {
+  "card": {
+   "id": "worst_piece",
+   "title": "Improve your worst piece",
+   "idea": "When nothing is hanging, find the piece that does the least and give it a better square."
+  },
+  "questions": [
+   {
+    "question": "Which of your pieces is doing the least?",
+    "choices": [
+     {
+      "id": "a8",
+      "text": "Rook on a8"
+     },
+     {
+      "id": "f8",
+      "text": "Rook on f8"
+     },
+     {
+      "id": "e7",
+      "text": "Bishop on e7"
+     }
+    ],
+    "answer": "f8",
+    "squares": [
+     "f8"
+    ],
+    "why": "The rook on f8 has 1 square to go to; your other knights, bishops and rooks have more. Improving the piece that does least gains most.",
+    "fen": "r1bq1rk1/2p1bpp1/p3p2p/1p2B3/2pPP1Q1/2R3P1/PP3PBP/5RK1 b - - 1 14"
+   },
+   {
+    "question": "Which of your pieces is doing the least?",
+    "choices": [
+     {
+      "id": "a8",
+      "text": "Rook on a8"
+     },
+     {
+      "id": "g6",
+      "text": "Bishop on g6"
+     },
+     {
+      "id": "h8",
+      "text": "Rook on h8"
+     }
+    ],
+    "answer": "h8",
+    "squares": [
+     "h8"
+    ],
+    "why": "The rook on h8 has 2 squares to go to; your other knights, bishops and rooks have more. Improving the piece that does least gains most.",
+    "fen": "r3k2r/ppqn1ppp/2n1P1b1/1B1p4/3Q4/1P5P/P1P2PPN/R3R1K1 b kq - 0 19"
+   },
+   {
+    "question": "Which of your pieces is doing the least?",
+    "choices": [
+     {
+      "id": "h8",
+      "text": "Rook on h8"
+     },
+     {
+      "id": "f6",
+      "text": "Knight on f6"
+     },
+     {
+      "id": "g7",
+      "text": "Bishop on g7"
+     }
+    ],
+    "answer": "g7",
+    "squares": [
+     "g7"
+    ],
+    "why": "The bishop on g7 has 0 squares to go to; your other knights, bishops and rooks have more. Improving the piece that does least gains most.",
+    "fen": "r4k1r/p1p1q1b1/bp1p1npp/n7/3PPN2/2P2P2/PPQ3PP/RNB2RK1 b - - 4 14"
+   },
+   {
+    "question": "Which of your pieces is doing the least?",
+    "choices": [
+     {
+      "id": "a8",
+      "text": "Rook on a8"
+     },
+     {
+      "id": "e8",
+      "text": "Rook on e8"
+     },
+     {
+      "id": "c8",
+      "text": "Bishop on c8"
+     }
+    ],
+    "answer": "a8",
+    "squares": [
+     "a8"
+    ],
+    "why": "The rook on a8 has 1 square to go to; your other knights, bishops and rooks have more. Improving the piece that does least gains most.",
+    "fen": "r1b1r1k1/ppp2ppp/2P5/6B1/4p1q1/5N2/PPP2PPP/R2QR1K1 b - - 0 16"
+   },
+   {
+    "question": "Which of your pieces is doing the least?",
+    "choices": [
+     {
+      "id": "g1",
+      "text": "Knight on g1"
+     },
+     {
+      "id": "f1",
+      "text": "Rook on f1"
+     },
+     {
+      "id": "a1",
+      "text": "Rook on a1"
+     }
+    ],
+    "answer": "a1",
+    "squares": [
+     "a1"
+    ],
+    "why": "The rook on a1 has 1 square to go to; your other knights, bishops and rooks have more. Improving the piece that does least gains most.",
+    "fen": "2k3rr/pp1n1p2/2p1pp2/8/3P1q2/2P2B1b/PP3PP1/R1Q2RNK w - - 0 20"
+   },
+   {
+    "question": "Which of your pieces is doing the least?",
+    "choices": [
+     {
+      "id": "c1",
+      "text": "Rook on c1"
+     },
+     {
+      "id": "d3",
+      "text": "Bishop on d3"
+     },
+     {
+      "id": "d2",
+      "text": "Bishop on d2"
+     }
+    ],
+    "answer": "d2",
+    "squares": [
+     "d2"
+    ],
+    "why": "The bishop on d2 has 1 square to go to; your other knights, bishops and rooks have more. Improving the piece that does least gains most.",
+    "fen": "1br1k2r/1pqnn1pp/P3p3/3p1p2/3P4/P1NBP2P/3BQPP1/R1R3K1 w k - 1 18"
+   },
+   {
+    "question": "Which of your pieces is doing the least?",
+    "choices": [
+     {
+      "id": "h1",
+      "text": "Rook on h1"
+     },
+     {
+      "id": "f1",
+      "text": "Bishop on f1"
+     },
+     {
+      "id": "d2",
+      "text": "Knight on d2"
+     }
+    ],
+    "answer": "h1",
+    "squares": [
+     "h1"
+    ],
+    "why": "The rook on h1 has 0 squares to go to; your other knights, bishops and rooks have more. Improving the piece that does least gains most.",
+    "fen": "2b2rk1/3pb1pp/2p2n2/q1P5/1PP5/8/3N2PP/B2Q1BKR w - - 1 17"
+   },
+   {
+    "question": "Which of your pieces is doing the least?",
+    "choices": [
+     {
+      "id": "c2",
+      "text": "Bishop on c2"
+     },
+     {
+      "id": "a4",
+      "text": "Knight on a4"
+     },
+     {
+      "id": "f2",
+      "text": "Bishop on f2"
+     }
+    ],
+    "answer": "a4",
+    "squares": [
+     "a4"
+    ],
+    "why": "The knight on a4 has 3 squares to go to; your other knights, bishops and rooks have more. Improving the piece that does least gains most.",
+    "fen": "6Q1/1b1nkn2/1p2p3/1P1p4/Nq1b4/8/2B2BPP/4R1K1 w - - 0 31"
+   }
+  ]
+ },
+ {
+  "card": {
+   "id": "open_file",
+   "title": "Rooks to open files",
+   "idea": "A rook behind pawns does nothing. Put it on a file with no pawns."
+  },
+  "questions": [
+   {
+    "question": "Which rook move puts a rook on the open file?",
+    "choices": [
+     {
+      "id": "h8g8",
+      "text": "Rg8"
+     },
+     {
+      "id": "a8b8",
+      "text": "Rb8"
+     },
+     {
+      "id": "a8c8",
+      "text": "Rc8"
+     }
+    ],
+    "answer": "a8c8",
+    "squares": [
+     "a8",
+     "c8"
+    ],
+    "why": "The c-file has no pawns on it, so a rook there sees down the whole board. The other squares are behind pawns.",
+    "fen": "r3k2r/pp2bppp/1qn1pn2/1N1p4/3P2b1/1QN1P1P1/PP3PBP/R1B1K2R b KQkq - 6 11"
+   },
+   {
+    "question": "Which rook move puts a rook on the open file?",
+    "choices": [
+     {
+      "id": "h8g8",
+      "text": "Rg8"
+     },
+     {
+      "id": "a8b8",
+      "text": "Rb8"
+     },
+     {
+      "id": "a8c8",
+      "text": "Rc8"
+     }
+    ],
+    "answer": "a8c8",
+    "squares": [
+     "a8",
+     "c8"
+    ],
+    "why": "The c-file has no pawns on it, so a rook there sees down the whole board. The other squares are behind pawns.",
+    "fen": "r2qkb1r/pp1npppp/1p1p4/1N1P4/Q3P3/8/PP2NPPP/R3K2R b KQkq - 3 11"
+   },
+   {
+    "question": "Which rook move puts a rook on the open file?",
+    "choices": [
+     {
+      "id": "b8a8",
+      "text": "Ra8"
+     },
+     {
+      "id": "b8d8",
+      "text": "Rd8"
+     },
+     {
+      "id": "b8c8",
+      "text": "Rc8"
+     }
+    ],
+    "answer": "b8c8",
+    "squares": [
+     "b8",
+     "c8"
+    ],
+    "why": "The c-file has no pawns on it, so a rook there sees down the whole board. The other squares are behind pawns.",
+    "fen": "1r2kb1r/1bRn2pp/3p2q1/1Q1P4/4PP2/4B3/PP4PP/5RK1 b k - 2 21"
+   },
+   {
+    "question": "Which rook move puts a rook on the open file?",
+    "choices": [
+     {
+      "id": "e8f8",
+      "text": "Rf8"
+     },
+     {
+      "id": "a8b8",
+      "text": "Rb8"
+     },
+     {
+      "id": "e8d8",
+      "text": "Rd8"
+     }
+    ],
+    "answer": "e8d8",
+    "squares": [
+     "e8",
+     "d8"
+    ],
+    "why": "The d-file has no pawns on it, so a rook there sees down the whole board. The other squares are behind pawns.",
+    "fen": "r1b1r1k1/1pq2ppp/2p2n2/p3b3/2P5/2NB2P1/PP2Q2P/R1B1R1K1 b - - 0 16"
+   },
+   {
+    "question": "Which rook move puts a rook on the open file?",
+    "choices": [
+     {
+      "id": "a8a6",
+      "text": "Ra6"
+     },
+     {
+      "id": "a8a7",
+      "text": "Ra7"
+     },
+     {
+      "id": "a8c8",
+      "text": "Rc8"
+     }
+    ],
+    "answer": "a8c8",
+    "squares": [
+     "a8",
+     "c8"
+    ],
+    "why": "The c-file has no pawns on it, so a rook there sees down the whole board. The other squares are behind pawns.",
+    "fen": "r2qkb1r/3n1ppp/1p2p3/p2Q1n1P/4NB2/5NP1/PP3PB1/R3R1K1 b kq - 0 17"
+   },
+   {
+    "question": "Which rook move puts a rook on the open file?",
+    "choices": [
+     {
+      "id": "e1f1",
+      "text": "Rf1"
+     },
+     {
+      "id": "a1c1",
+      "text": "Rac1"
+     },
+     {
+      "id": "a1a2",
+      "text": "Ra2"
+     }
+    ],
+    "answer": "e1f1",
+    "squares": [
+     "e1",
+     "f1"
+    ],
+    "why": "The f-file has no pawns on it, so a rook there sees down the whole board. The other squares are behind pawns.",
+    "fen": "6k1/1bp1q1n1/np1p1rQ1/p2P3P/4P3/P1PN4/6B1/R3R1K1 w - - 1 34"
+   },
+   {
+    "question": "Which rook move puts a rook on the open file?",
+    "choices": [
+     {
+      "id": "a8c8",
+      "text": "Rc8"
+     },
+     {
+      "id": "a8b8",
+      "text": "Rb8"
+     },
+     {
+      "id": "h8g8",
+      "text": "Rg8"
+     }
+    ],
+    "answer": "a8c8",
+    "squares": [
+     "a8",
+     "c8"
+    ],
+    "why": "The c-file has no pawns on it, so a rook there sees down the whole board. The other squares are behind pawns.",
+    "fen": "r2qkb1r/3p1ppp/p3p3/np1Q4/4N3/5N2/PB3PPP/R3R1K1 b kq - 0 14"
+   },
+   {
+    "question": "Which rook move puts a rook on the open file?",
+    "choices": [
+     {
+      "id": "f1f3",
+      "text": "Rf3"
+     },
+     {
+      "id": "f1f2",
+      "text": "Rf2"
+     },
+     {
+      "id": "c1a1",
+      "text": "Ra1"
+     }
+    ],
+    "answer": "c1a1",
+    "squares": [
+     "c1",
+     "a1"
+    ],
+    "why": "The a-file has no pawns on it, so a rook there sees down the whole board. The other squares are behind pawns.",
+    "fen": "6nr/3bbpk1/1q2p2p/3pP1p1/1P1N1P1P/2rB4/3NQ1P1/2R2RK1 w - - 0 24"
+   }
+  ]
+ },
+ {
+  "card": {
+   "id": "closed_centre",
+   "title": "Locked centre: attack on the wing",
+   "idea": "When the d- and e-pawns are locked, the middle is stuck. Attack on the side where their king lives, with your wing pawns."
+  },
+  "questions": [
+   {
+    "question": "The centre is locked. Where do you attack?",
+    "choices": [
+     {
+      "id": "k",
+      "text": "On the kingside, with the f, g and h pawns"
+     },
+     {
+      "id": "q",
+      "text": "On the queenside, with the a, b and c pawns"
+     },
+     {
+      "id": "c",
+      "text": "In the centre, push the d and e pawns"
+     }
+    ],
+    "answer": "q",
+    "squares": [
+     "c1"
+    ],
+    "why": "The d- and e-pawns are locked head to head, so the centre cannot open. Their king is on the queenside, so push the pawns on that side to open lines at it.",
+    "fen": "r2q1b1k/3n1b2/5p1P/p3pN2/1p1pP1Q1/1N1P1P2/PP6/2K4R b - - 1 30"
+   },
+   {
+    "question": "The centre is locked. Where do you attack?",
+    "choices": [
+     {
+      "id": "k",
+      "text": "On the kingside, with the f, g and h pawns"
+     },
+     {
+      "id": "q",
+      "text": "On the queenside, with the a, b and c pawns"
+     },
+     {
+      "id": "c",
+      "text": "In the centre, push the d and e pawns"
+     }
+    ],
+    "answer": "q",
+    "squares": [
+     "c1"
+    ],
+    "why": "The d- and e-pawns are locked head to head, so the centre cannot open. Their king is on the queenside, so push the pawns on that side to open lines at it.",
+    "fen": "r6r/2p1qpk1/1p1p1n1p/pPnPpPB1/2P1P3/8/P1B3QN/2K3R1 b - - 0 28"
+   },
+   {
+    "question": "The centre is locked. Where do you attack?",
+    "choices": [
+     {
+      "id": "k",
+      "text": "On the kingside, with the f, g and h pawns"
+     },
+     {
+      "id": "q",
+      "text": "On the queenside, with the a, b and c pawns"
+     },
+     {
+      "id": "c",
+      "text": "In the centre, push the d and e pawns"
+     }
+    ],
+    "answer": "k",
+    "squares": [
+     "g8"
+    ],
+    "why": "The d- and e-pawns are locked head to head, so the centre cannot open. Their king is on the kingside, so push the pawns on that side to open lines at it.",
+    "fen": "2r1nrk1/3bqp1p/p2p2p1/2nPp3/4P1PP/5P2/1PPQB3/1NKR2NR w - - 3 18"
+   },
+   {
+    "question": "The centre is locked. Where do you attack?",
+    "choices": [
+     {
+      "id": "k",
+      "text": "On the kingside, with the f, g and h pawns"
+     },
+     {
+      "id": "q",
+      "text": "On the queenside, with the a, b and c pawns"
+     },
+     {
+      "id": "c",
+      "text": "In the centre, push the d and e pawns"
+     }
+    ],
+    "answer": "k",
+    "squares": [
+     "g8"
+    ],
+    "why": "The d- and e-pawns are locked head to head, so the centre cannot open. Their king is on the kingside, so push the pawns on that side to open lines at it.",
+    "fen": "r2q1rk1/ppp4p/2n1p1pn/3pPb2/3P3b/2PB3P/PP4P1/RNBQ1KNR w - - 3 12"
+   },
+   {
+    "question": "The centre is locked. Where do you attack?",
+    "choices": [
+     {
+      "id": "k",
+      "text": "On the kingside, with the f, g and h pawns"
+     },
+     {
+      "id": "q",
+      "text": "On the queenside, with the a, b and c pawns"
+     },
+     {
+      "id": "c",
+      "text": "In the centre, push the d and e pawns"
+     }
+    ],
+    "answer": "k",
+    "squares": [
+     "g8"
+    ],
+    "why": "The d- and e-pawns are locked head to head, so the centre cannot open. Their king is on the kingside, so push the pawns on that side to open lines at it.",
+    "fen": "r4rk1/1n4p1/p2p4/1ppPp1qp/PP2Pp2/2P2Pnb/2B2RPN/R2Q1NK1 w - - 0 25"
+   },
+   {
+    "question": "The centre is locked. Where do you attack?",
+    "choices": [
+     {
+      "id": "k",
+      "text": "On the kingside, with the f, g and h pawns"
+     },
+     {
+      "id": "q",
+      "text": "On the queenside, with the a, b and c pawns"
+     },
+     {
+      "id": "c",
+      "text": "In the centre, push the d and e pawns"
+     }
+    ],
+    "answer": "k",
+    "squares": [
+     "g8"
+    ],
+    "why": "The d- and e-pawns are locked head to head, so the centre cannot open. Their king is on the kingside, so push the pawns on that side to open lines at it.",
+    "fen": "r3r1k1/p4pb1/2pp2pp/1p1Pp3/1PP1P1nq/P1N1BQ2/5P2/RB2R1K1 w - - 5 22"
+   },
+   {
+    "question": "The centre is locked. Where do you attack?",
+    "choices": [
+     {
+      "id": "k",
+      "text": "On the kingside, with the f, g and h pawns"
+     },
+     {
+      "id": "q",
+      "text": "On the queenside, with the a, b and c pawns"
+     },
+     {
+      "id": "c",
+      "text": "In the centre, push the d and e pawns"
+     }
+    ],
+    "answer": "q",
+    "squares": [
+     "c1"
+    ],
+    "why": "The d- and e-pawns are locked head to head, so the centre cannot open. Their king is on the queenside, so push the pawns on that side to open lines at it.",
+    "fen": "2r2rk1/p2p1p1p/1pnPp1pn/q3P3/4N2Q/2N5/PP3PPP/2KR3R b - - 5 20"
+   },
+   {
+    "question": "The centre is locked. Where do you attack?",
+    "choices": [
+     {
+      "id": "k",
+      "text": "On the kingside, with the f, g and h pawns"
+     },
+     {
+      "id": "q",
+      "text": "On the queenside, with the a, b and c pawns"
+     },
+     {
+      "id": "c",
+      "text": "In the centre, push the d and e pawns"
+     }
+    ],
+    "answer": "k",
+    "squares": [
+     "g1"
+    ],
+    "why": "The d- and e-pawns are locked head to head, so the centre cannot open. Their king is on the kingside, so push the pawns on that side to open lines at it.",
+    "fen": "r1bq1r1k/4b2p/p3p1R1/3pPp1N/2pP4/2P1P2Q/3B2PP/1R4K1 b - - 0 25"
+   }
+  ]
+ },
+ {
+  "card": {
+   "id": "trade_ahead",
+   "title": "Trade when ahead",
+   "idea": "With more material, swap equal pieces. The extra piece counts for more with fewer left."
+  },
+  "questions": [
+   {
+    "question": "You are ahead. Which move trades pieces?",
+    "choices": [
+     {
+      "id": "h6g5",
+      "text": "Bxg5"
+     },
+     {
+      "id": "h6g7",
+      "text": "Bg7"
+     },
+     {
+      "id": "e1d1",
+      "text": "Rd1"
+     }
+    ],
+    "answer": "h6g5",
+    "squares": [
+     "h6",
+     "g5"
+    ],
+    "why": "You are 3 points up. Bxg5 swaps equal pieces: your lead stays and the board gets emptier.",
+    "fen": "r2q2k1/pp3p1p/5npb/3p2N1/3P1Q1P/1PP5/1P4K1/RNB1r3 b - - 2 21"
+   },
+   {
+    "question": "You are ahead. Which move trades pieces?",
+    "choices": [
+     {
+      "id": "e4f3",
+      "text": "Qf3"
+     },
+     {
+      "id": "h4g3",
+      "text": "Bg3"
+     },
+     {
+      "id": "d6b5",
+      "text": "Nxb5"
+     }
+    ],
+    "answer": "d6b5",
+    "squares": [
+     "d6",
+     "b5"
+    ],
+    "why": "You are 3 points up. Nxb5 swaps equal pieces: your lead stays and the board gets emptier.",
+    "fen": "q2r2k1/5pb1/3N2p1/1n1rP1P1/4QP1B/1P1pR2P/P2R2K1/8 w - - 3 46"
+   },
+   {
+    "question": "You are ahead. Which move trades pieces?",
+    "choices": [
+     {
+      "id": "h8f8",
+      "text": "Rf8"
+     },
+     {
+      "id": "e5c3",
+      "text": "Bxc3"
+     },
+     {
+      "id": "c7c5",
+      "text": "c5"
+     }
+    ],
+    "answer": "e5c3",
+    "squares": [
+     "e5",
+     "c3"
+    ],
+    "why": "You are 4 points up. Bxc3 swaps equal pieces: your lead stays and the board gets emptier.",
+    "fen": "r1bkn2r/1pp2p1p/p3p1p1/4b3/2P4P/2N5/PPPB1P2/2KR3R b - - 1 17"
+   },
+   {
+    "question": "You are ahead. Which move trades pieces?",
+    "choices": [
+     {
+      "id": "f4e3",
+      "text": "Be3"
+     },
+     {
+      "id": "d2e4",
+      "text": "Nxe4"
+     },
+     {
+      "id": "f1g2",
+      "text": "Bg2"
+     }
+    ],
+    "answer": "d2e4",
+    "squares": [
+     "d2",
+     "e4"
+    ],
+    "why": "You are 3 points up. Nxe4 swaps equal pieces: your lead stays and the board gets emptier.",
+    "fen": "5rk1/pp3pbp/4b1p1/q2p4/1n2nB2/6P1/PPPNPP1P/1R1QKB1R w K - 2 14"
+   },
+   {
+    "question": "You are ahead. Which move trades pieces?",
+    "choices": [
+     {
+      "id": "c2a4",
+      "text": "Ba4"
+     },
+     {
+      "id": "d1e1",
+      "text": "Re1"
+     },
+     {
+      "id": "d5e3",
+      "text": "Nxe3"
+     }
+    ],
+    "answer": "d5e3",
+    "squares": [
+     "d5",
+     "e3"
+    ],
+    "why": "You are 5 points up. Nxe3 swaps equal pieces: your lead stays and the board gets emptier.",
+    "fen": "5rk1/5pp1/1Q5p/3Nq2n/1P1N4/P3bP2/2B3PP/3R3K w - - 1 30"
+   },
+   {
+    "question": "You are ahead. Which move trades pieces?",
+    "choices": [
+     {
+      "id": "a5c5",
+      "text": "Qc5"
+     },
+     {
+      "id": "b6c4",
+      "text": "Nxc4"
+     },
+     {
+      "id": "h7g5",
+      "text": "Ng5"
+     }
+    ],
+    "answer": "b6c4",
+    "squares": [
+     "b6",
+     "c4"
+    ],
+    "why": "You are 3 points up. Nxc4 swaps equal pieces: your lead stays and the board gets emptier.",
+    "fen": "5r2/p2r2kn/1n2Q1p1/q3p3/1pB1P3/5P2/PPP1N1P1/1K5R b - - 0 25"
+   },
+   {
+    "question": "You are ahead. Which move trades pieces?",
+    "choices": [
+     {
+      "id": "g4f3",
+      "text": "Bxf3"
+     },
+     {
+      "id": "a8d8",
+      "text": "Rd8"
+     },
+     {
+      "id": "g4c8",
+      "text": "Bc8"
+     }
+    ],
+    "answer": "g4f3",
+    "squares": [
+     "g4",
+     "f3"
+    ],
+    "why": "You are 4 points up. Bxf3 swaps equal pieces: your lead stays and the board gets emptier.",
+    "fen": "r3k2r/pp3p1p/1qn3p1/2N5/1P3Pb1/P2PpN2/2P3PP/Q4RK1 b kq - 0 16"
+   },
+   {
+    "question": "You are ahead. Which move trades pieces?",
+    "choices": [
+     {
+      "id": "c3d2",
+      "text": "Bxd2"
+     },
+     {
+      "id": "b8c6",
+      "text": "Nc6"
+     },
+     {
+      "id": "h7h6",
+      "text": "h6"
+     }
+    ],
+    "answer": "c3d2",
+    "squares": [
+     "c3",
+     "d2"
+    ],
+    "why": "You are 5 points up. Bxd2 swaps equal pieces: your lead stays and the board gets emptier.",
+    "fen": "rnb1k2r/pp2p2p/3p2p1/8/8/1Pb2N2/P2N2PP/2RK3R b kq - 1 15"
+   }
+  ]
+ },
+ {
+  "card": {
+   "id": "own_king",
+   "title": "Do not open your own king",
+   "idea": "The pawns in front of your castled king are its shield. Leave them alone unless you have a reason."
+  },
+  "questions": [
+   {
+    "question": "Which move weakens your own king?",
+    "choices": [
+     {
+      "id": "d2b3",
+      "text": "Nb3"
+     },
+     {
+      "id": "d2c4",
+      "text": "Nc4"
+     },
+     {
+      "id": "g2g3",
+      "text": "g3"
+     }
+    ],
+    "answer": "g2g3",
+    "squares": [
+     "g2",
+     "g1"
+    ],
+    "why": "g3 moves a pawn that shields your castled king. Once it has gone, checks and attacks come in through the gap.",
+    "fen": "r2r2k1/2R2ppp/p3p3/8/1P2bn2/P4N2/1B1N1PPP/3R2K1 w - - 0 20"
+   },
+   {
+    "question": "Which move weakens your own king?",
+    "choices": [
+     {
+      "id": "f7f5",
+      "text": "f5"
+     },
+     {
+      "id": "e7b4",
+      "text": "Bb4"
+     },
+     {
+      "id": "a8b8",
+      "text": "Rb8"
+     }
+    ],
+    "answer": "f7f5",
+    "squares": [
+     "f7",
+     "g8"
+    ],
+    "why": "f5 moves a pawn that shields your castled king. Once it has gone, checks and attacks come in through the gap.",
+    "fen": "r1bq1rk1/2p1bpp1/p3p2p/1p2B3/2pPP1Q1/2R3P1/PP3PBP/5RK1 b - - 1 14"
+   },
+   {
+    "question": "Which move weakens your own king?",
+    "choices": [
+     {
+      "id": "h2h4",
+      "text": "h4"
+     },
+     {
+      "id": "a1b1",
+      "text": "Rb1"
+     },
+     {
+      "id": "e4g4",
+      "text": "Rg4"
+     }
+    ],
+    "answer": "h2h4",
+    "squares": [
+     "h2",
+     "g1"
+    ],
+    "why": "h4 moves a pawn that shields your castled king. Once it has gone, checks and attacks come in through the gap.",
+    "fen": "r4r1k/pp4pp/4n3/2p1B3/2Q1R3/2N5/PP1q2PP/R5K1 w - - 3 23"
+   },
+   {
+    "question": "Which move weakens your own king?",
+    "choices": [
+     {
+      "id": "h7h6",
+      "text": "h6"
+     },
+     {
+      "id": "c8e6",
+      "text": "Be6"
+     },
+     {
+      "id": "c8f5",
+      "text": "Bf5"
+     }
+    ],
+    "answer": "h7h6",
+    "squares": [
+     "h7",
+     "g8"
+    ],
+    "why": "h6 moves a pawn that shields your castled king. Once it has gone, checks and attacks come in through the gap.",
+    "fen": "r1b1r1k1/ppp2ppp/2P5/6B1/4p1q1/5N2/PPP2PPP/R2QR1K1 b - - 0 16"
+   },
+   {
+    "question": "Which move weakens your own king?",
+    "choices": [
+     {
+      "id": "f1e1",
+      "text": "Re1"
+     },
+     {
+      "id": "g2g3",
+      "text": "g3"
+     },
+     {
+      "id": "c1d1",
+      "text": "Qd1"
+     }
+    ],
+    "answer": "g2g3",
+    "squares": [
+     "g2",
+     "h1"
+    ],
+    "why": "g3 moves a pawn that shields your castled king. Once it has gone, checks and attacks come in through the gap.",
+    "fen": "2k3rr/pp1n1p2/2p1pp2/8/3P1q2/2P2B1b/PP3PP1/R1Q2RNK w - - 0 20"
+   },
+   {
+    "question": "Which move weakens your own king?",
+    "choices": [
+     {
+      "id": "e2h5",
+      "text": "Qh5+"
+     },
+     {
+      "id": "f2f3",
+      "text": "f3"
+     },
+     {
+      "id": "c3d1",
+      "text": "Nd1"
+     }
+    ],
+    "answer": "f2f3",
+    "squares": [
+     "f2",
+     "g1"
+    ],
+    "why": "f3 moves a pawn that shields your castled king. Once it has gone, checks and attacks come in through the gap.",
+    "fen": "1br1k2r/1pqnn1pp/P3p3/3p1p2/3P4/P1NBP2P/3BQPP1/R1R3K1 w k - 1 18"
+   },
+   {
+    "question": "Which move weakens your own king?",
+    "choices": [
+     {
+      "id": "a1d4",
+      "text": "Bd4"
+     },
+     {
+      "id": "f1e2",
+      "text": "Be2"
+     },
+     {
+      "id": "h2h4",
+      "text": "h4"
+     }
+    ],
+    "answer": "h2h4",
+    "squares": [
+     "h2",
+     "g1"
+    ],
+    "why": "h4 moves a pawn that shields your castled king. Once it has gone, checks and attacks come in through the gap.",
+    "fen": "2b2rk1/3pb1pp/2p2n2/q1P5/1PP5/8/3N2PP/B2Q1BKR w - - 1 17"
+   },
+   {
+    "question": "Which move weakens your own king?",
+    "choices": [
+     {
+      "id": "g2g4",
+      "text": "g4"
+     },
+     {
+      "id": "g8g4",
+      "text": "Qg4"
+     },
+     {
+      "id": "c2d1",
+      "text": "Bd1"
+     }
+    ],
+    "answer": "g2g4",
+    "squares": [
+     "g2",
+     "g1"
+    ],
+    "why": "g4 moves a pawn that shields your castled king. Once it has gone, checks and attacks come in through the gap.",
+    "fen": "6Q1/1b1nkn2/1p2p3/1P1p4/Nq1b4/8/2B2BPP/4R1K1 w - - 0 31"
+   }
+  ]
+ }
+]

@@ -1,0 +1,20 @@
+/* Board theme: muted dark squares from the cool greys; last move / selection in cream at low opacity. Loaded after the vendor css. */
+cg-board {
+  background-color: #7d8793;
+  background-image: conic-gradient(#4a525d 0 25%, #7d8793 0 50%, #4a525d 0 75%, #7d8793 0);
+  background-size: 25% 25%;
+  border-radius: 0;
+}
+cg-board square.move-dest { background: radial-gradient(rgba(241,230,200,.5) 20%, transparent 22%); }
+cg-board square.oc.move-dest { background: radial-gradient(transparent 0%, transparent 80%, rgba(241,230,200,.45) 80%); }
+cg-board square.move-dest:hover { background: rgba(241,230,200,.28); }
+cg-board square.last-move { background-color: rgba(242,196,107,.55); }
+cg-board square.selected { background-color: rgba(241,230,200,.6); }
+cg-board square.check { background: radial-gradient(ellipse at center, rgba(242,196,107,.85) 0%, rgba(242,196,107,.45) 30%, rgba(242,196,107,0) 85%); }
+.orientation-white .ranks :nth-child(odd), .orientation-white .files :nth-child(even),
+.orientation-black .ranks :nth-child(even), .orientation-black .files :nth-child(odd),
+coords.squares:nth-of-type(odd) :nth-child(even), coords.squares:nth-of-type(even) :nth-child(odd) { color: rgba(245,245,247,.72); }
+.orientation-white .ranks :nth-child(even), .orientation-white .files :nth-child(odd),
+.orientation-black .ranks :nth-child(odd), .orientation-black .files :nth-child(even),
+coords.squares:nth-of-type(odd) :nth-child(odd), coords.squares:nth-of-type(even) :nth-child(even) { color: rgba(10,11,13,.6); }
+.cg-wrap coords { font: 400 10px/1 var(--font-mono); }
